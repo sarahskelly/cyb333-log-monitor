@@ -1,0 +1,3 @@
+alert_type,timestamp,ip,user,count_or_detail
+PRIV_LOGIN,2025-10-25T15:32:40,192.168.1.5,root,N/A
+ERROR_SPIKE,2025-10-25T15:35:25,172.16.0.9,N/A,10

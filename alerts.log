@@ -1,0 +1,2 @@
+2025-10-25 16:39:41 ALERT: Possible privileged login detected: user root from 192.168.1.5 at 2025-10-25 15:32:40
+2025-10-25 16:39:41 ALERT: Error spike detected from 172.16.0.9: 10 ERRORs

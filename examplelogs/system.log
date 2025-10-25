@@ -1,0 +1,16 @@
+2025-10-25 15:30:01 host sshd[1234]: Failed password for invalid user admin from 10.0.0.11 port 52344 ssh2
+2025-10-25 15:30:20 host sshd[1234]: Failed password for invalid user admin from 10.0.0.11 port 52345 ssh2
+2025-10-25 15:31:05 host sshd[1234]: Failed password for invalid user admin from 10.0.0.11 port 52346 ssh2
+2025-10-25 15:31:45 host sshd[1234]: Failed password for invalid user admin from 10.0.0.11 port 52347 ssh2
+2025-10-25 15:32:10 host sshd[1234]: Failed password for invalid user admin from 10.0.0.11 port 52348 ssh2
+2025-10-25 15:32:40 host sshd[1234]: Accepted password for root from 192.168.1.5 port 34567 ssh2
+2025-10-25 15:33:00 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:33:20 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:33:40 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:34:00 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:34:10 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:34:25 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:34:40 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:34:55 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:35:10 host app[222]: ERROR Something broke in module X from 172.16.0.9
+2025-10-25 15:35:25 host app[222]: ERROR Something broke in module X from 172.16.0.9
